@@ -1,0 +1,54 @@
+# Arma la demo con una versión fija del proyecto del equipo y la publica en GitHub Pages.
+# Requisito único en el repo: Settings → Pages → Source: "GitHub Actions".
+name: Publicar
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # permite correrlo a mano desde GitHub
+
+permissions:
+  contents: read
+
+jobs:
+  armar:
+    name: Armar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # El código del equipo no se copia a este repo: se baja en cada publicación.
+      - uses: actions/checkout@v7
+        with:
+          repository: FMartineezz/Tp-dds-CodigoAVoluntad
+          ref: 8094dc246d61bcc66cd5fdb59f1883d46a9ed6b6
+          path: equipo
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: equipo/package-lock.json
+      - run: npm ci --ignore-scripts
+        working-directory: equipo
+      # La demo usa las mismas dependencias que el proyecto.
+      - run: ln -s equipo/node_modules node_modules
+      - run: npm run build
+        env:
+          BASE: /${{ github.event.repository.name }}/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: sitio
+
+  publicar:
+    name: Publicar
+    needs: armar
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency: pages # nunca dos publicaciones a la vez
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

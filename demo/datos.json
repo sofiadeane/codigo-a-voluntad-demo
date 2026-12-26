@@ -1,0 +1,2125 @@
+{
+ "fecha": "2026-12-26T17:14:56.459Z",
+ "personasColaboradoras": [
+  {
+   "_id": "a00000000000000000000001",
+   "nombreFantasia": "DevNeko",
+   "git": "https://example.org/github/devneko",
+   "nombre": "Lucía",
+   "apellido": "Gómez",
+   "habilidades": [
+    "6b2ff61054e6b3238cee16bb",
+    "6b2ff61054e6b3238cee16c0",
+    "6b2ff61054e6b3238cee16bd"
+   ],
+   "pronombres": [
+    "ella"
+   ],
+   "presentacion": "Desarrolladora frontend apasionada por proyectos comunitarios y de código abierto.",
+   "foto": null,
+   "sitioWeb": null,
+   "contactos": [
+    {
+     "tipo": "email",
+     "valor": "devneko@example.org"
+    },
+    {
+     "tipo": "whatsapp",
+     "valor": "1100000000"
+    }
+   ],
+   "bloquearMensajeInterno": false,
+   "redesSociales": [
+    {
+     "tipo": "linkedin",
+     "url": "https://example.org/linkedin/in/devneko"
+    }
+   ],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.406Z",
+   "createdAt": "2026-12-26T17:14:56.416Z",
+   "updatedAt": "2026-12-26T17:14:56.416Z"
+  },
+  {
+   "_id": "a00000000000000000000002",
+   "nombreFantasia": "BackendBeto",
+   "git": "https://example.org/gitlab/backendbeto",
+   "nombre": null,
+   "apellido": null,
+   "habilidades": [
+    "6b2ff61054e6b3238cee16bc",
+    "6b2ff61054e6b3238cee16be"
+   ],
+   "pronombres": null,
+   "presentacion": "Backend developer. Prefiere no recibir mensajes internos.",
+   "foto": null,
+   "sitioWeb": null,
+   "contactos": [
+    {
+     "tipo": "email",
+     "valor": "beto@example.org"
+    }
+   ],
+   "bloquearMensajeInterno": true,
+   "redesSociales": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.406Z",
+   "createdAt": "2026-12-26T17:14:56.416Z",
+   "updatedAt": "2026-12-26T17:14:56.416Z"
+  },
+  {
+   "_id": "a00000000000000000000003",
+   "nombreFantasia": "QA Tincho",
+   "git": "https://example.org/github/qatincho",
+   "nombre": "Martín",
+   "apellido": null,
+   "habilidades": [
+    "6b2ff61054e6b3238cee16c1",
+    "6b2ff61054e6b3238cee16bf",
+    "6b2ff61054e6b3238cee16c2"
+   ],
+   "pronombres": [
+    "él"
+   ],
+   "presentacion": "Tester con experiencia en automatización.",
+   "foto": null,
+   "sitioWeb": null,
+   "contactos": [
+    {
+     "tipo": "sms",
+     "valor": "1100000000"
+    }
+   ],
+   "bloquearMensajeInterno": false,
+   "redesSociales": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.411Z",
+   "createdAt": "2026-12-26T17:14:56.416Z",
+   "updatedAt": "2026-12-26T17:14:56.416Z"
+  },
+  {
+   "_id": "a00000000000000000000004",
+   "nombreFantasia": "DataSol",
+   "git": "https://example.org/github/datasol",
+   "nombre": null,
+   "apellido": null,
+   "habilidades": [
+    "6b2ff61054e6b3238cee16c3"
+   ],
+   "pronombres": null,
+   "presentacion": "Analista de datos. Me interesan proyectos con impacto social.",
+   "foto": null,
+   "sitioWeb": null,
+   "contactos": [
+    {
+     "tipo": "email",
+     "valor": "datasol@example.org"
+    }
+   ],
+   "bloquearMensajeInterno": false,
+   "redesSociales": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.407Z",
+   "createdAt": "2026-12-26T17:14:56.416Z",
+   "updatedAt": "2026-12-26T17:14:56.416Z"
+  },
+  {
+   "_id": "a00000000000000000000005",
+   "nombreFantasia": "FullstackFer",
+   "git": "https://example.org/github/fullstackfer",
+   "nombre": "Fernanda",
+   "apellido": "Ruiz",
+   "habilidades": [
+    "6b2ff61054e6b3238cee16bb",
+    "6b2ff61054e6b3238cee16bc",
+    "6b2ff61054e6b3238cee16c0",
+    "6b2ff61054e6b3238cee16bf"
+   ],
+   "pronombres": [
+    "ella"
+   ],
+   "presentacion": "Fullstack JS. Puedo dedicar algunas horas por semana.",
+   "foto": null,
+   "sitioWeb": null,
+   "contactos": [
+    {
+     "tipo": "email",
+     "valor": "fer@example.org"
+    }
+   ],
+   "bloquearMensajeInterno": false,
+   "redesSociales": [
+    {
+     "tipo": "github",
+     "url": "https://example.org/github/fullstackfer"
+    }
+   ],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.411Z",
+   "createdAt": "2026-12-26T17:14:56.416Z",
+   "updatedAt": "2026-12-26T17:14:56.416Z"
+  },
+  {
+   "_id": "a00000000000000000000006",
+   "nombreFantasia": "Ana Docs",
+   "git": "https://example.org/github/anadocs",
+   "nombre": null,
+   "apellido": null,
+   "habilidades": [
+    "6b2ff61054e6b3238cee16be",
+    "6b2ff61054e6b3238cee16bf"
+   ],
+   "pronombres": [
+    "ella"
+   ],
+   "presentacion": "Documentación técnica y diseño de APIs.",
+   "foto": null,
+   "sitioWeb": null,
+   "contactos": [
+    {
+     "tipo": "whatsapp",
+     "valor": "1100000000"
+    }
+   ],
+   "bloquearMensajeInterno": false,
+   "redesSociales": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.407Z",
+   "createdAt": "2026-12-26T17:14:56.416Z",
+   "updatedAt": "2026-12-26T17:14:56.416Z"
+  },
+  {
+   "_id": "a00000000000000000000007",
+   "nombreFantasia": "PixelPampa",
+   "git": "https://example.org/gitlab/pixelpampa",
+   "nombre": null,
+   "apellido": null,
+   "habilidades": [
+    "6b2ff61054e6b3238cee16c0",
+    "6b2ff61054e6b3238cee16c1"
+   ],
+   "pronombres": null,
+   "presentacion": null,
+   "foto": null,
+   "sitioWeb": null,
+   "contactos": [],
+   "bloquearMensajeInterno": false,
+   "redesSociales": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.414Z",
+   "createdAt": "2026-12-26T17:14:56.416Z",
+   "updatedAt": "2026-12-26T17:14:56.416Z"
+  },
+  {
+   "_id": "a00000000000000000000008",
+   "nombreFantasia": "UserEliminado",
+   "git": "github:UserEliminadoa00000000000000000000008",
+   "nombre": "Usuario",
+   "apellido": "Eliminado",
+   "habilidades": [
+    "6b2ff61054e6b3238cee16bb",
+    "6b2ff61054e6b3238cee16bd"
+   ],
+   "pronombres": [],
+   "presentacion": "Presentacion Usuario Eliminado",
+   "foto": null,
+   "sitioWeb": null,
+   "contactos": [],
+   "bloquearMensajeInterno": false,
+   "redesSociales": [],
+   "activo": false,
+   "fotoSubida": null,
+   "createdAt": "2026-12-26T17:14:56.416Z",
+   "updatedAt": "2026-12-26T17:14:56.457Z"
+  }
+ ],
+ "postulaciones": [
+  {
+   "_id": "6b2ff61054e6b3238cee1727",
+   "personaColaboradora": "a00000000000000000000001",
+   "colectivo": "c00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "perfil": "6b2ff61054e6b3238cee16e2",
+   "anonima": false,
+   "estado": "aceptada",
+   "fechaResolucion": "2026-12-16T17:14:56.443Z",
+   "createdAt": "2026-12-26T17:14:56.444Z",
+   "updatedAt": "2026-12-26T17:14:56.444Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1729",
+   "personaColaboradora": "a00000000000000000000005",
+   "colectivo": "c00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "perfil": "6b2ff61054e6b3238cee16e2",
+   "anonima": false,
+   "estado": "pendiente",
+   "createdAt": "2026-12-26T17:14:56.444Z",
+   "updatedAt": "2026-12-26T17:14:56.444Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee172a",
+   "personaColaboradora": "a00000000000000000000005",
+   "colectivo": "c00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "perfil": "6b2ff61054e6b3238cee16e3",
+   "anonima": false,
+   "estado": "rechazada",
+   "fechaResolucion": "2026-12-20T17:14:56.445Z",
+   "createdAt": "2026-12-26T17:14:56.445Z",
+   "updatedAt": "2026-12-26T17:14:56.445Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee172b",
+   "personaColaboradora": "a00000000000000000000002",
+   "colectivo": "c00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "perfil": "6b2ff61054e6b3238cee16e3",
+   "anonima": false,
+   "estado": "aceptada",
+   "fechaResolucion": "2026-12-21T17:14:56.445Z",
+   "createdAt": "2026-12-26T17:14:56.445Z",
+   "updatedAt": "2026-12-26T17:14:56.445Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee172d",
+   "personaColaboradora": "a00000000000000000000003",
+   "colectivo": "c00000000000000000000002",
+   "proyecto": "6b2ff61054e6b3238cee16e6",
+   "perfil": "6b2ff61054e6b3238cee16e7",
+   "anonima": true,
+   "estado": "aceptada",
+   "fechaResolucion": "2026-12-14T17:14:56.445Z",
+   "createdAt": "2026-12-26T17:14:56.446Z",
+   "updatedAt": "2026-12-26T17:14:56.446Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee172f",
+   "personaColaboradora": "a00000000000000000000004",
+   "colectivo": "c00000000000000000000002",
+   "proyecto": "6b2ff61054e6b3238cee16e6",
+   "perfil": "6b2ff61054e6b3238cee16e8",
+   "anonima": false,
+   "estado": "pendiente",
+   "createdAt": "2026-12-26T17:14:56.446Z",
+   "updatedAt": "2026-12-26T17:14:56.446Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1730",
+   "personaColaboradora": "a00000000000000000000001",
+   "colectivo": "c00000000000000000000003",
+   "proyecto": "6b2ff61054e6b3238cee16ec",
+   "perfil": "6b2ff61054e6b3238cee16ed",
+   "anonima": false,
+   "estado": "aceptada",
+   "fechaResolucion": "2026-10-27T17:14:56.446Z",
+   "createdAt": "2026-12-26T17:14:56.446Z",
+   "updatedAt": "2026-12-26T17:14:56.446Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1732",
+   "personaColaboradora": "a00000000000000000000005",
+   "colectivo": "c00000000000000000000004",
+   "proyecto": "6b2ff61054e6b3238cee16f1",
+   "perfil": "6b2ff61054e6b3238cee16f2",
+   "anonima": false,
+   "estado": "aceptada",
+   "fechaResolucion": "2026-11-16T17:14:56.447Z",
+   "createdAt": "2026-12-26T17:14:56.447Z",
+   "updatedAt": "2026-12-26T17:14:56.447Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1734",
+   "personaColaboradora": "a00000000000000000000006",
+   "colectivo": "c00000000000000000000004",
+   "proyecto": "6b2ff61054e6b3238cee16f1",
+   "perfil": "6b2ff61054e6b3238cee16f3",
+   "anonima": false,
+   "estado": "aceptada",
+   "fechaResolucion": "2026-11-26T17:14:56.447Z",
+   "createdAt": "2026-12-26T17:14:56.447Z",
+   "updatedAt": "2026-12-26T17:14:56.447Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1736",
+   "personaColaboradora": "a00000000000000000000001",
+   "colectivo": "c00000000000000000000002",
+   "proyecto": "6b2ff61054e6b3238cee16f5",
+   "perfil": "6b2ff61054e6b3238cee16f6",
+   "anonima": false,
+   "estado": "rechazada",
+   "fechaResolucion": "2026-12-18T17:14:56.448Z",
+   "createdAt": "2026-12-26T17:14:56.448Z",
+   "updatedAt": "2026-12-26T17:14:56.448Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1737",
+   "personaColaboradora": "a00000000000000000000008",
+   "colectivo": "c00000000000000000000006",
+   "proyecto": "6b2ff61054e6b3238cee16f7",
+   "perfil": "6b2ff61054e6b3238cee16f8",
+   "anonima": false,
+   "estado": "aceptada",
+   "fechaResolucion": "2026-09-27T17:14:56.448Z",
+   "createdAt": "2026-12-26T17:14:56.448Z",
+   "updatedAt": "2026-12-26T17:14:56.448Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1739",
+   "personaColaboradora": "a00000000000000000000005",
+   "colectivo": "c00000000000000000000006",
+   "proyecto": "6b2ff61054e6b3238cee16f7",
+   "perfil": "6b2ff61054e6b3238cee16f8",
+   "anonima": false,
+   "estado": "rechazada",
+   "fechaResolucion": "2026-12-16T17:14:56.449Z",
+   "createdAt": "2026-12-26T17:14:56.449Z",
+   "updatedAt": "2026-12-26T17:14:56.449Z"
+  }
+ ],
+ "valoraciones": [
+  {
+   "_id": "6b2ff61054e6b3238cee173a",
+   "colaboracion": "6b2ff61054e6b3238cee1731",
+   "evaluador": "colectivo",
+   "autor": "c00000000000000000000003",
+   "destinatario": "a00000000000000000000001",
+   "puntaje": 5,
+   "comentario": "Excelente compromiso, cumplió todos los plazos.",
+   "createdAt": "2026-12-23T19:14:56.450Z",
+   "updatedAt": "2026-12-26T17:14:56.450Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee173b",
+   "colaboracion": "6b2ff61054e6b3238cee1731",
+   "evaluador": "persona",
+   "autor": "a00000000000000000000001",
+   "destinatario": "c00000000000000000000003",
+   "puntaje": 4,
+   "comentario": "Muy buena organización de la asamblea.",
+   "createdAt": "2026-12-20T21:14:56.450Z",
+   "updatedAt": "2026-12-26T17:14:56.450Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee173c",
+   "colaboracion": "6b2ff61054e6b3238cee1735",
+   "evaluador": "persona",
+   "autor": "a00000000000000000000006",
+   "destinatario": "c00000000000000000000004",
+   "puntaje": 2,
+   "comentario": "Me dieron de baja sin explicación.",
+   "createdAt": "2026-12-17T23:14:56.450Z",
+   "updatedAt": "2026-12-26T17:14:56.450Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee173d",
+   "colaboracion": "6b2ff61054e6b3238cee1733",
+   "evaluador": "colectivo",
+   "autor": "c00000000000000000000004",
+   "destinatario": "a00000000000000000000005",
+   "puntaje": 3,
+   "comentario": null,
+   "createdAt": "2026-12-15T01:14:56.450Z",
+   "updatedAt": "2026-12-26T17:14:56.450Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee173e",
+   "colaboracion": "6b2ff61054e6b3238cee1738",
+   "evaluador": "colectivo",
+   "autor": "c00000000000000000000006",
+   "destinatario": "a00000000000000000000008",
+   "puntaje": 5,
+   "comentario": "Gran trabajo con el catálogo.",
+   "createdAt": "2026-12-12T03:14:56.450Z",
+   "updatedAt": "2026-12-26T17:14:56.450Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee173f",
+   "colaboracion": "6b2ff61054e6b3238cee1738",
+   "evaluador": "persona",
+   "autor": "a00000000000000000000008",
+   "destinatario": "c00000000000000000000006",
+   "puntaje": 1,
+   "comentario": "Nunca pagaron el incentivo prometido.",
+   "createdAt": "2026-12-09T05:14:56.450Z",
+   "updatedAt": "2026-12-26T17:14:56.450Z"
+  }
+ ],
+ "proyectos": [
+  {
+   "_id": "6b2ff61054e6b3238cee16e1",
+   "titulo": "Plataforma de Donaciones Comunitarias",
+   "descripcion": "App web para gestionar entregas de alimentos e insumos en el barrio.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee16e2",
+     "descripcion": "Desarrollo frontend",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c0"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16bd"
+     ],
+     "horas": 10,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.419Z",
+     "updatedAt": "2026-12-26T17:14:56.419Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee16e3",
+     "descripcion": "Desarrollo backend",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bc"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16be"
+     ],
+     "horas": 20,
+     "tipoDeCompromiso": "mensual",
+     "modalidadDeColaboracion": "incentivo_economico",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.419Z",
+     "updatedAt": "2026-12-26T17:14:56.419Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000001",
+   "urlSistema": "https://example.org/donaciones",
+   "urlDonaciones": "https://example.org/cafecito/colectivoambiental",
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee16e4",
+     "descripcion": "Relevamiento de requerimientos con el colectivo",
+     "porcentaje": 15,
+     "urlCodigoFuente": "https://example.org/github/colectivo-ambiental/donaciones",
+     "createdAt": "2026-12-26T17:14:56.419Z",
+     "updatedAt": "2026-12-26T17:14:56.419Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee16e5",
+     "descripcion": "MVP con registro de donaciones",
+     "porcentaje": 30,
+     "urlCodigoFuente": "https://example.org/github/colectivo-ambiental/donaciones",
+     "createdAt": "2026-12-26T17:14:56.419Z",
+     "updatedAt": "2026-12-26T17:14:56.419Z"
+    }
+   ],
+   "finalizado": false,
+   "fechaCierre": "2027-04-25T17:14:56.418Z",
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-01-25T17:14:56.418Z",
+   "createdAt": "2026-12-26T17:14:56.419Z",
+   "updatedAt": "2026-12-26T17:14:56.419Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16e6",
+   "titulo": "Mapa de Huertas Urbanas",
+   "descripcion": "Mapa colaborativo de huertas comunitarias y su producción.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee16e7",
+     "descripcion": "Tester",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c1"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c2"
+     ],
+     "horas": 5,
+     "tipoDeCompromiso": "mensual",
+     "modalidadDeColaboracion": "gratuita",
+     "createdAt": "2026-12-26T17:14:56.423Z",
+     "updatedAt": "2026-12-26T17:14:56.423Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee16e8",
+     "descripcion": "Analista de Datos",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c3"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16bb"
+     ],
+     "horas": 15,
+     "tipoDeCompromiso": "mensual",
+     "modalidadDeColaboracion": "incentivo_economico",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.423Z",
+     "updatedAt": "2026-12-26T17:14:56.423Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000002",
+   "urlSistema": "https://example.org/mapa",
+   "urlDonaciones": null,
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee16e9",
+     "descripcion": "Carga inicial de huertas relevadas",
+     "porcentaje": 20,
+     "urlCodigoFuente": "https://example.org/github/huertas/mapa",
+     "createdAt": "2026-12-26T17:14:56.423Z",
+     "updatedAt": "2026-12-26T17:14:56.423Z"
+    }
+   ],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "createdAt": "2026-12-26T17:14:56.423Z",
+   "updatedAt": "2026-12-26T17:14:56.423Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16ea",
+   "titulo": "Feria de Semillas Online",
+   "descripcion": "Catálogo para intercambiar semillas entre huertas y reservar retiros en la feria.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee16eb",
+     "descripcion": "Desarrollo web",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bb",
+      "6b2ff61054e6b3238cee16c0"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16bd"
+     ],
+     "horas": 6,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.425Z",
+     "updatedAt": "2026-12-26T17:14:56.425Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000002",
+   "urlSistema": "https://example.org/semillas",
+   "urlDonaciones": null,
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-02-09T17:14:56.424Z",
+   "createdAt": "2026-12-26T17:14:56.425Z",
+   "updatedAt": "2026-12-26T17:14:56.425Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16ec",
+   "titulo": "Sitio de la Asamblea",
+   "descripcion": "Sitio institucional con agenda de actividades y petitorios.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee16ed",
+     "descripcion": "Desarrollo web",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bb"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c0"
+     ],
+     "horas": 40,
+     "tipoDeCompromiso": "total",
+     "modalidadDeColaboracion": "contratacion_eventual",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.426Z",
+     "updatedAt": "2026-12-26T17:14:56.426Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000003",
+   "urlSistema": "https://example.org/asambleaespaciosverdes",
+   "urlDonaciones": null,
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee16ee",
+     "descripcion": "Diseño y maquetado",
+     "porcentaje": 40,
+     "urlCodigoFuente": "https://example.org/github/asamblea-ev/sitio",
+     "createdAt": "2026-12-26T17:14:56.426Z",
+     "updatedAt": "2026-12-26T17:14:56.426Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee16ef",
+     "descripcion": "Agenda de actividades",
+     "porcentaje": 35,
+     "urlCodigoFuente": "https://example.org/github/asamblea-ev/sitio",
+     "createdAt": "2026-12-26T17:14:56.426Z",
+     "updatedAt": "2026-12-26T17:14:56.426Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee16f0",
+     "descripcion": "Publicación en producción",
+     "porcentaje": 25,
+     "urlCodigoFuente": "https://example.org/github/asamblea-ev/sitio",
+     "createdAt": "2026-12-26T17:14:56.426Z",
+     "updatedAt": "2026-12-26T17:14:56.426Z"
+    }
+   ],
+   "finalizado": true,
+   "busquedaCerrada": false,
+   "createdAt": "2026-12-26T17:14:56.426Z",
+   "updatedAt": "2026-12-26T17:14:56.426Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16f1",
+   "titulo": "Sistema de Turnos del Comedor",
+   "descripcion": "Gestión de turnos de almuerzo e inscripción a talleres de oficios.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee16f2",
+     "descripcion": "Backend de turnos",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bc"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16bf"
+     ],
+     "horas": 8,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.428Z",
+     "updatedAt": "2026-12-26T17:14:56.428Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee16f3",
+     "descripcion": "Documentación de la API",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16be"
+     ],
+     "habilidadesOpcionales": [],
+     "horas": 12,
+     "tipoDeCompromiso": "total",
+     "modalidadDeColaboracion": "gratuita",
+     "createdAt": "2026-12-26T17:14:56.428Z",
+     "updatedAt": "2026-12-26T17:14:56.428Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000004",
+   "urlSistema": "https://example.org/turnos",
+   "urlDonaciones": null,
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee16f4",
+     "descripcion": "Modelo de datos y endpoints de turnos",
+     "porcentaje": 50,
+     "urlCodigoFuente": "https://example.org/github/lospibes/turnos",
+     "createdAt": "2026-12-26T17:14:56.428Z",
+     "updatedAt": "2026-12-26T17:14:56.428Z"
+    }
+   ],
+   "finalizado": false,
+   "busquedaCerrada": true,
+   "createdAt": "2026-12-26T17:14:56.428Z",
+   "updatedAt": "2026-12-26T17:14:56.428Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16f5",
+   "titulo": "Huerta Escolar Digital",
+   "descripcion": "Registro de siembras y cosechas para las escuelas del barrio.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee16f6",
+     "descripcion": "Desarrollo web",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bb"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c0"
+     ],
+     "horas": 6,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.429Z",
+     "updatedAt": "2026-12-26T17:14:56.429Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000002",
+   "urlSistema": "https://example.org/escuelas",
+   "urlDonaciones": null,
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2026-12-21T17:14:56.429Z",
+   "createdAt": "2026-12-26T17:14:56.429Z",
+   "updatedAt": "2026-12-26T17:14:56.429Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16f7",
+   "titulo": "App de Adopciones",
+   "descripcion": "Catálogo de animales en adopción con seguimiento post adopción.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee16f8",
+     "descripcion": "Desarrollo frontend",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c0",
+      "6b2ff61054e6b3238cee16bb"
+     ],
+     "habilidadesOpcionales": [],
+     "horas": 30,
+     "tipoDeCompromiso": "total",
+     "modalidadDeColaboracion": "incentivo_economico",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.430Z",
+     "updatedAt": "2026-12-26T17:14:56.430Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000006",
+   "urlSistema": "https://example.org/adopta",
+   "urlDonaciones": "https://example.org/cafecito/fundacionhuellas",
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee16f9",
+     "descripcion": "Catálogo de animales",
+     "porcentaje": 60,
+     "urlCodigoFuente": "https://example.org/github/huellas/adopciones",
+     "createdAt": "2026-12-26T17:14:56.430Z",
+     "updatedAt": "2026-12-26T17:14:56.430Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee16fa",
+     "descripcion": "Formulario de adopción",
+     "porcentaje": 30,
+     "urlCodigoFuente": "https://example.org/github/huellas/adopciones",
+     "createdAt": "2026-12-26T17:14:56.430Z",
+     "updatedAt": "2026-12-26T17:14:56.430Z"
+    }
+   ],
+   "finalizado": true,
+   "fechaCierre": "2026-12-16T17:14:56.430Z",
+   "busquedaCerrada": false,
+   "createdAt": "2026-12-26T17:14:56.430Z",
+   "updatedAt": "2026-12-26T17:14:56.430Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16fb",
+   "titulo": "Tienda Online de la Cooperativa",
+   "descripcion": "Catálogo y pedidos mayoristas de ropa de trabajo hecha por la cooperativa.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee16fc",
+     "descripcion": "Desarrollo web",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c0"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c4"
+     ],
+     "horas": 8,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "incentivo_economico",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.431Z",
+     "updatedAt": "2026-12-26T17:14:56.431Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee16fd",
+     "descripcion": "Base de datos de pedidos",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c6"
+     ],
+     "habilidadesOpcionales": [],
+     "horas": 16,
+     "tipoDeCompromiso": "mensual",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.431Z",
+     "updatedAt": "2026-12-26T17:14:56.431Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000007",
+   "urlSistema": "https://example.org/tienda",
+   "urlDonaciones": "https://example.org/cafecito/hilandofuturo",
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee16fe",
+     "descripcion": "Relevamiento de productos",
+     "porcentaje": 10,
+     "urlCodigoFuente": "https://example.org/github/hilandofuturo/tienda",
+     "createdAt": "2026-12-26T17:14:56.431Z",
+     "updatedAt": "2026-12-26T17:14:56.431Z"
+    }
+   ],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-02-04T17:14:56.431Z",
+   "createdAt": "2026-12-26T17:14:56.431Z",
+   "updatedAt": "2026-12-26T17:14:56.431Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16ff",
+   "titulo": "Control de Stock de Telas",
+   "descripcion": "Planilla web para saber cuánta tela queda y cuándo hay que comprar.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1700",
+     "descripcion": "Desarrollo backend",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c8"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c6"
+     ],
+     "horas": 5,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.432Z",
+     "updatedAt": "2026-12-26T17:14:56.432Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000007",
+   "urlSistema": "https://example.org/stock",
+   "urlDonaciones": null,
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "createdAt": "2026-12-26T17:14:56.432Z",
+   "updatedAt": "2026-12-26T17:14:56.432Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1701",
+   "titulo": "Grilla de Programación de la Radio",
+   "descripcion": "Sitio con la grilla semanal, los podcasts y el vivo de la radio.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1702",
+     "descripcion": "Desarrollo frontend",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c0"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c9"
+     ],
+     "horas": 6,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.433Z",
+     "updatedAt": "2026-12-26T17:14:56.433Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000008",
+   "urlSistema": "https://example.org/larebelde",
+   "urlDonaciones": "https://example.org/cafecito/larebelde",
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee1703",
+     "descripcion": "Maqueta aprobada por la asamblea de la radio",
+     "porcentaje": 15,
+     "urlCodigoFuente": "https://example.org/github/larebelde/sitio",
+     "createdAt": "2026-12-26T17:14:56.433Z",
+     "updatedAt": "2026-12-26T17:14:56.433Z"
+    }
+   ],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-01-15T17:14:56.433Z",
+   "createdAt": "2026-12-26T17:14:56.433Z",
+   "updatedAt": "2026-12-26T17:14:56.433Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1704",
+   "titulo": "App de la Radio para Celulares",
+   "descripcion": "Escuchar la radio en vivo desde el celular, con avisos de los programas.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1705",
+     "descripcion": "Desarrollo mobile",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c7"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16bb"
+     ],
+     "horas": 10,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "contratacion_eventual",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.435Z",
+     "updatedAt": "2026-12-26T17:14:56.435Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee1706",
+     "descripcion": "Diseño de la app",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c4"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16cc"
+     ],
+     "horas": 20,
+     "tipoDeCompromiso": "mensual",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.435Z",
+     "updatedAt": "2026-12-26T17:14:56.435Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000008",
+   "urlSistema": "https://example.org/app",
+   "urlDonaciones": null,
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-02-24T17:14:56.434Z",
+   "createdAt": "2026-12-26T17:14:56.435Z",
+   "updatedAt": "2026-12-26T17:14:56.435Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1707",
+   "titulo": "Seguimiento del Apoyo Escolar",
+   "descripcion": "Registro de asistencia y avances de cada chico en el apoyo escolar.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1708",
+     "descripcion": "Desarrollo fullstack",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bc",
+      "6b2ff61054e6b3238cee16c0"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c5"
+     ],
+     "horas": 8,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.435Z",
+     "updatedAt": "2026-12-26T17:14:56.435Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000009",
+   "urlSistema": "https://example.org/apoyo",
+   "urlDonaciones": null,
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee1709",
+     "descripcion": "Entrevistas con las docentes",
+     "porcentaje": 10,
+     "urlCodigoFuente": "https://example.org/github/aprenderjugando/apoyo",
+     "createdAt": "2026-12-26T17:14:56.435Z",
+     "updatedAt": "2026-12-26T17:14:56.435Z"
+    }
+   ],
+   "finalizado": false,
+   "fechaCierre": "2027-07-14T17:14:56.435Z",
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-01-20T17:14:56.435Z",
+   "createdAt": "2026-12-26T17:14:56.435Z",
+   "updatedAt": "2026-12-26T17:14:56.435Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee170a",
+   "titulo": "Catálogo de la Ludoteca",
+   "descripcion": "Préstamo de juegos y libros de la ludoteca, con reservas por WhatsApp.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee170b",
+     "descripcion": "Desarrollo web",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bb"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c9"
+     ],
+     "horas": 4,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "createdAt": "2026-12-26T17:14:56.436Z",
+     "updatedAt": "2026-12-26T17:14:56.436Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000009",
+   "urlSistema": "https://example.org/ludoteca",
+   "urlDonaciones": null,
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "createdAt": "2026-12-26T17:14:56.436Z",
+   "updatedAt": "2026-12-26T17:14:56.436Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee170c",
+   "titulo": "Mapa de Calidad del Agua",
+   "descripcion": "Mapa público con las mediciones de agua que hacen los vecinos en cada barrio.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee170d",
+     "descripcion": "Visualización de mediciones",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16cd"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c8",
+      "6b2ff61054e6b3238cee16c3"
+     ],
+     "horas": 10,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.437Z",
+     "updatedAt": "2026-12-26T17:14:56.437Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee170e",
+     "descripcion": "Backend de mediciones",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bc"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c5"
+     ],
+     "horas": 20,
+     "tipoDeCompromiso": "mensual",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.437Z",
+     "updatedAt": "2026-12-26T17:14:56.437Z"
+    }
+   ],
+   "colectivo": "c0000000000000000000000a",
+   "urlSistema": "https://example.org/mapa",
+   "urlDonaciones": null,
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee170f",
+     "descripcion": "Carga de mediciones históricas",
+     "porcentaje": 25,
+     "urlCodigoFuente": "https://example.org/github/agua-neuquen/mapa",
+     "createdAt": "2026-12-26T17:14:56.437Z",
+     "updatedAt": "2026-12-26T17:14:56.437Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee1710",
+     "descripcion": "Mapa con capas por barrio",
+     "porcentaje": 20,
+     "urlCodigoFuente": "https://example.org/github/agua-neuquen/mapa",
+     "createdAt": "2026-12-26T17:14:56.437Z",
+     "updatedAt": "2026-12-26T17:14:56.437Z"
+    }
+   ],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-01-30T17:14:56.436Z",
+   "createdAt": "2026-12-26T17:14:56.437Z",
+   "updatedAt": "2026-12-26T17:14:56.437Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1711",
+   "titulo": "Alertas de Cortes de Agua",
+   "descripcion": "Bot que avisa por Telegram cuando se anuncia un corte en el barrio.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1712",
+     "descripcion": "Bot de avisos",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c8"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16ca"
+     ],
+     "horas": 6,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.437Z",
+     "updatedAt": "2026-12-26T17:14:56.437Z"
+    }
+   ],
+   "colectivo": "c0000000000000000000000a",
+   "urlSistema": "https://example.org/alertas",
+   "urlDonaciones": null,
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee1713",
+     "descripcion": "Bot respondiendo en el grupo de prueba",
+     "porcentaje": 40,
+     "urlCodigoFuente": "https://example.org/github/agua-neuquen/alertas",
+     "createdAt": "2026-12-26T17:14:56.437Z",
+     "updatedAt": "2026-12-26T17:14:56.437Z"
+    }
+   ],
+   "finalizado": false,
+   "busquedaCerrada": true,
+   "createdAt": "2026-12-26T17:14:56.437Z",
+   "updatedAt": "2026-12-26T17:14:56.437Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1714",
+   "titulo": "Plataforma de Talleres de Robótica",
+   "descripcion": "Inscripción a talleres, material de clase y entregas de los proyectos.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1715",
+     "descripcion": "Desarrollo web",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c0",
+      "6b2ff61054e6b3238cee16bb"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16cb"
+     ],
+     "horas": 10,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.438Z",
+     "updatedAt": "2026-12-26T17:14:56.438Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee1716",
+     "descripcion": "Infraestructura",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16ca"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16cb"
+     ],
+     "horas": 12,
+     "tipoDeCompromiso": "mensual",
+     "modalidadDeColaboracion": "contratacion_eventual",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.438Z",
+     "updatedAt": "2026-12-26T17:14:56.438Z"
+    }
+   ],
+   "colectivo": "c0000000000000000000000b",
+   "urlSistema": "https://example.org/talleres",
+   "urlDonaciones": "https://example.org/cafecito/clubciencia",
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-02-14T17:14:56.438Z",
+   "createdAt": "2026-12-26T17:14:56.438Z",
+   "updatedAt": "2026-12-26T17:14:56.438Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1717",
+   "titulo": "Sitio del Club de Ciencia",
+   "descripcion": "Sitio institucional con galería de proyectos y calendario de olimpíadas.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1718",
+     "descripcion": "Desarrollo web",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bb"
+     ],
+     "habilidadesOpcionales": [],
+     "horas": 5,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.439Z",
+     "updatedAt": "2026-12-26T17:14:56.439Z"
+    }
+   ],
+   "colectivo": "c0000000000000000000000b",
+   "urlSistema": "https://example.org/clubcienciapatagonia",
+   "urlDonaciones": null,
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee1719",
+     "descripcion": "Diseño",
+     "porcentaje": 30,
+     "urlCodigoFuente": "https://example.org/github/clubciencia/sitio",
+     "createdAt": "2026-12-26T17:14:56.439Z",
+     "updatedAt": "2026-12-26T17:14:56.439Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee171a",
+     "descripcion": "Publicación",
+     "porcentaje": 70,
+     "urlCodigoFuente": "https://example.org/github/clubciencia/sitio",
+     "createdAt": "2026-12-26T17:14:56.439Z",
+     "updatedAt": "2026-12-26T17:14:56.439Z"
+    }
+   ],
+   "finalizado": true,
+   "busquedaCerrada": false,
+   "createdAt": "2026-12-26T17:14:56.439Z",
+   "updatedAt": "2026-12-26T17:14:56.439Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee171b",
+   "titulo": "Préstamo de Libros de la Ludoteca",
+   "descripcion": "Catálogo de libros con préstamos y aviso de devolución por mail.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee171c",
+     "descripcion": "Desarrollo fullstack",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bc"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c5",
+      "6b2ff61054e6b3238cee16c0"
+     ],
+     "horas": 6,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 2,
+     "createdAt": "2026-12-26T17:14:56.440Z",
+     "updatedAt": "2026-12-26T17:14:56.440Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000009",
+   "urlSistema": "https://example.org/libros",
+   "urlDonaciones": null,
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-01-25T17:14:56.439Z",
+   "createdAt": "2026-12-26T17:14:56.440Z",
+   "updatedAt": "2026-12-26T17:14:56.440Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee171d",
+   "titulo": "Encuesta de Oyentes",
+   "descripcion": "Encuesta y tablero para saber qué programas y talleres pide el barrio.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee171e",
+     "descripcion": "Investigación con usuarios",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16cc"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16cd"
+     ],
+     "horas": 10,
+     "tipoDeCompromiso": "mensual",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.440Z",
+     "updatedAt": "2026-12-26T17:14:56.440Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000008",
+   "urlSistema": "https://example.org/encuesta",
+   "urlDonaciones": null,
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-01-10T17:14:56.440Z",
+   "createdAt": "2026-12-26T17:14:56.440Z",
+   "updatedAt": "2026-12-26T17:14:56.440Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee171f",
+   "titulo": "Huella de Carbono del Barrio",
+   "descripcion": "Calculadora de huella de carbono para comercios y hogares del barrio.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1720",
+     "descripcion": "Análisis de datos",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c3"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16cd"
+     ],
+     "horas": 8,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.441Z",
+     "updatedAt": "2026-12-26T17:14:56.441Z"
+    },
+    {
+     "_id": "6b2ff61054e6b3238cee1721",
+     "descripcion": "Desarrollo frontend",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c0"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c9"
+     ],
+     "horas": 8,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.441Z",
+     "updatedAt": "2026-12-26T17:14:56.441Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000001",
+   "urlSistema": "https://example.org/huella",
+   "urlDonaciones": null,
+   "logros": [
+    {
+     "_id": "6b2ff61054e6b3238cee1722",
+     "descripcion": "Fórmulas validadas con especialistas",
+     "porcentaje": 20,
+     "urlCodigoFuente": "https://example.org/github/colectivo-ambiental/huella",
+     "createdAt": "2026-12-26T17:14:56.441Z",
+     "updatedAt": "2026-12-26T17:14:56.441Z"
+    }
+   ],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-02-09T17:14:56.441Z",
+   "createdAt": "2026-12-26T17:14:56.441Z",
+   "updatedAt": "2026-12-26T17:14:56.441Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1723",
+   "titulo": "Agenda de Jornadas de Limpieza",
+   "descripcion": "Calendario de jornadas de limpieza en plazas, con inscripción de voluntarios.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1724",
+     "descripcion": "Desarrollo web",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16bb"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c5"
+     ],
+     "horas": 4,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "gratuita",
+     "createdAt": "2026-12-26T17:14:56.442Z",
+     "updatedAt": "2026-12-26T17:14:56.442Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000003",
+   "urlSistema": "https://example.org/jornadas",
+   "urlDonaciones": null,
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-01-05T17:14:56.442Z",
+   "createdAt": "2026-12-26T17:14:56.442Z",
+   "updatedAt": "2026-12-26T17:14:56.442Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1725",
+   "titulo": "Menú Semanal del Comedor",
+   "descripcion": "Publicar el menú de la semana y cuántas viandas hay disponibles cada día.",
+   "perfiles": [
+    {
+     "_id": "6b2ff61054e6b3238cee1726",
+     "descripcion": "Desarrollo mobile",
+     "habilidadesRequeridas": [
+      "6b2ff61054e6b3238cee16c7"
+     ],
+     "habilidadesOpcionales": [
+      "6b2ff61054e6b3238cee16c4"
+     ],
+     "horas": 6,
+     "tipoDeCompromiso": "semanal",
+     "modalidadDeColaboracion": "incentivo_economico",
+     "cantidadMaxima": 1,
+     "createdAt": "2026-12-26T17:14:56.443Z",
+     "updatedAt": "2026-12-26T17:14:56.443Z"
+    }
+   ],
+   "colectivo": "c00000000000000000000004",
+   "urlSistema": "https://example.org/menu",
+   "urlDonaciones": null,
+   "logros": [],
+   "finalizado": false,
+   "busquedaCerrada": false,
+   "fechaLimiteBusqueda": "2027-01-25T17:14:56.443Z",
+   "createdAt": "2026-12-26T17:14:56.443Z",
+   "updatedAt": "2026-12-26T17:14:56.443Z"
+  }
+ ],
+ "colectivos": [
+  {
+   "_id": "c00000000000000000000001",
+   "nombre": "Colectivo Ambiental CABA",
+   "descripcion": "Organización dedicada a promover el cuidado del medio ambiente y la sustentabilidad en la Ciudad de Buenos Aires.",
+   "ubicacion": "caba",
+   "tipoDeColectivo": "fundacion",
+   "proyectos": [
+    "6b2ff61054e6b3238cee16e1",
+    "6b2ff61054e6b3238cee171f"
+   ],
+   "redesSociales": [
+    {
+     "tipo": "instagram",
+     "url": "https://example.org/instagram/colectivoambientalcaba"
+    },
+    {
+     "tipo": "github",
+     "url": "https://example.org/github/colectivo-ambiental"
+    }
+   ],
+   "denuncias": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.352Z",
+   "createdAt": "2026-12-26T17:14:56.376Z",
+   "updatedAt": "2026-12-26T17:14:56.442Z"
+  },
+  {
+   "_id": "c00000000000000000000002",
+   "nombre": "Red de Huertas de Palermo",
+   "descripcion": "Colectivo de vecinos enfocado en la agricultura urbana, el compostaje comunitario y el intercambio de semillas.",
+   "ubicacion": "caba",
+   "tipoDeColectivo": "asociacion barrial",
+   "proyectos": [
+    "6b2ff61054e6b3238cee16e6",
+    "6b2ff61054e6b3238cee16ea",
+    "6b2ff61054e6b3238cee16f5"
+   ],
+   "redesSociales": [
+    {
+     "tipo": "facebook",
+     "url": "https://example.org/facebook/huertaspalermo"
+    }
+   ],
+   "denuncias": [
+    {
+     "_id": "6b2ff61054e6b3238cee1741",
+     "descripcion": "Me piden horas extra fuera del compromiso mensual acordado.",
+     "fecha": "2026-12-22T17:14:56.451Z",
+     "estado": "en_revision",
+     "colaboracionId": "6b2ff61054e6b3238cee172e",
+     "createdAt": "2026-12-26T17:14:56.451Z",
+     "updatedAt": "2026-12-26T17:14:56.451Z"
+    }
+   ],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.351Z",
+   "createdAt": "2026-12-26T17:14:56.376Z",
+   "updatedAt": "2026-12-26T17:14:56.451Z"
+  },
+  {
+   "_id": "c00000000000000000000003",
+   "nombre": "Asamblea Abierta por los Espacios Verdes",
+   "descripcion": "Espacio horizontal de discusión y acción ciudadana para defender los parques públicos e impulsar proyectos ecológicos.",
+   "ubicacion": "buenos aires",
+   "tipoDeColectivo": "asamblea",
+   "proyectos": [
+    "6b2ff61054e6b3238cee16ec",
+    "6b2ff61054e6b3238cee1723"
+   ],
+   "redesSociales": [],
+   "denuncias": [
+    {
+     "_id": "6b2ff61054e6b3238cee1743",
+     "descripcion": "Cambiaron el diseño sin consultarme.",
+     "fecha": "2026-11-11T17:14:56.452Z",
+     "estado": "descartada",
+     "colaboracionId": "6b2ff61054e6b3238cee1731",
+     "createdAt": "2026-12-26T17:14:56.452Z",
+     "updatedAt": "2026-12-26T17:14:56.452Z"
+    }
+   ],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.352Z",
+   "createdAt": "2026-12-26T17:14:56.375Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "c00000000000000000000004",
+   "nombre": "Comedor Los Pibes",
+   "descripcion": "ONG que sostiene un comedor comunitario y talleres de oficios para jóvenes.",
+   "ubicacion": "cordoba",
+   "tipoDeColectivo": "ong",
+   "proyectos": [
+    "6b2ff61054e6b3238cee16f1",
+    "6b2ff61054e6b3238cee1725"
+   ],
+   "redesSociales": [],
+   "denuncias": [
+    {
+     "_id": "6b2ff61054e6b3238cee1740",
+     "descripcion": "Me desasociaron del proyecto sin aviso después de entregar la documentación.",
+     "fecha": "2026-12-24T17:14:56.450Z",
+     "estado": "pendiente",
+     "colaboracionId": "6b2ff61054e6b3238cee1735",
+     "createdAt": "2026-12-26T17:14:56.450Z",
+     "updatedAt": "2026-12-26T17:14:56.450Z"
+    }
+   ],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.352Z",
+   "createdAt": "2026-12-26T17:14:56.375Z",
+   "updatedAt": "2026-12-26T17:14:56.450Z"
+  },
+  {
+   "_id": "c00000000000000000000005",
+   "nombre": "Biblioteca Popular Sur",
+   "descripcion": "Biblioteca barrial con apoyo escolar y club de lectura.",
+   "ubicacion": "santa fe",
+   "tipoDeColectivo": "asociacion barrial",
+   "proyectos": [],
+   "redesSociales": [],
+   "denuncias": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.359Z",
+   "createdAt": "2026-12-26T17:14:56.375Z",
+   "updatedAt": "2026-12-26T17:14:56.375Z"
+  },
+  {
+   "_id": "c00000000000000000000006",
+   "nombre": "Fundación Huellas",
+   "descripcion": "Rescate y adopción responsable de animales en Mendoza.",
+   "ubicacion": "mendoza",
+   "tipoDeColectivo": "fundacion",
+   "proyectos": [
+    "6b2ff61054e6b3238cee16f7"
+   ],
+   "redesSociales": [
+    {
+     "tipo": "instagram",
+     "url": "https://example.org/instagram/fundacionhuellas"
+    }
+   ],
+   "denuncias": [
+    {
+     "_id": "6b2ff61054e6b3238cee1742",
+     "descripcion": "No se pagó el incentivo económico publicado en el perfil.",
+     "fecha": "2026-12-06T17:14:56.451Z",
+     "estado": "resuelta",
+     "colaboracionId": "6b2ff61054e6b3238cee1738",
+     "createdAt": "2026-12-26T17:14:56.451Z",
+     "updatedAt": "2026-12-26T17:14:56.451Z"
+    }
+   ],
+   "activo": false,
+   "fotoSubida": null,
+   "createdAt": "2026-12-26T17:14:56.376Z",
+   "updatedAt": "2026-12-26T17:14:56.455Z"
+  },
+  {
+   "_id": "c00000000000000000000007",
+   "nombre": "Cooperativa Textil Hilando Futuro",
+   "descripcion": "Cooperativa de costureras que vende ropa de trabajo y arma talleres de oficio.",
+   "ubicacion": "tucuman",
+   "tipoDeColectivo": "asociacion barrial",
+   "proyectos": [
+    "6b2ff61054e6b3238cee16fb",
+    "6b2ff61054e6b3238cee16ff"
+   ],
+   "redesSociales": [
+    {
+     "tipo": "instagram",
+     "url": "https://example.org/instagram/hilandofuturo"
+    }
+   ],
+   "denuncias": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.362Z",
+   "createdAt": "2026-12-26T17:14:56.376Z",
+   "updatedAt": "2026-12-26T17:14:56.432Z"
+  },
+  {
+   "_id": "c00000000000000000000008",
+   "nombre": "Radio Comunitaria La Rebelde",
+   "descripcion": "Radio barrial que transmite por FM y streaming, con programas hechos por vecinos.",
+   "ubicacion": "salta",
+   "tipoDeColectivo": "ong",
+   "proyectos": [
+    "6b2ff61054e6b3238cee1701",
+    "6b2ff61054e6b3238cee1704",
+    "6b2ff61054e6b3238cee171d"
+   ],
+   "redesSociales": [
+    {
+     "tipo": "facebook",
+     "url": "https://example.org/facebook/radiolarebelde"
+    }
+   ],
+   "denuncias": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.356Z",
+   "createdAt": "2026-12-26T17:14:56.376Z",
+   "updatedAt": "2026-12-26T17:14:56.441Z"
+  },
+  {
+   "_id": "c00000000000000000000009",
+   "nombre": "Fundación Aprender Jugando",
+   "descripcion": "Apoyo escolar y ludotecas para chicos de 6 a 12 años en barrios populares.",
+   "ubicacion": "buenos aires",
+   "tipoDeColectivo": "fundacion",
+   "proyectos": [
+    "6b2ff61054e6b3238cee1707",
+    "6b2ff61054e6b3238cee170a",
+    "6b2ff61054e6b3238cee171b"
+   ],
+   "redesSociales": [],
+   "denuncias": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.362Z",
+   "createdAt": "2026-12-26T17:14:56.375Z",
+   "updatedAt": "2026-12-26T17:14:56.440Z"
+  },
+  {
+   "_id": "c0000000000000000000000a",
+   "nombre": "Asamblea por el Agua de Neuquén",
+   "descripcion": "Vecinos que monitorean la calidad del agua y difunden los resultados.",
+   "ubicacion": "neuquen",
+   "tipoDeColectivo": "asamblea",
+   "proyectos": [
+    "6b2ff61054e6b3238cee170c",
+    "6b2ff61054e6b3238cee1711"
+   ],
+   "redesSociales": [
+    {
+     "tipo": "github",
+     "url": "https://example.org/github/agua-neuquen"
+    }
+   ],
+   "denuncias": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.364Z",
+   "createdAt": "2026-12-26T17:14:56.376Z",
+   "updatedAt": "2026-12-26T17:14:56.438Z"
+  },
+  {
+   "_id": "c0000000000000000000000b",
+   "nombre": "Club de Ciencia Patagonia",
+   "descripcion": "Talleres de robótica y programación para adolescentes de la Patagonia.",
+   "ubicacion": "rio negro",
+   "tipoDeColectivo": "ong",
+   "proyectos": [
+    "6b2ff61054e6b3238cee1714",
+    "6b2ff61054e6b3238cee1717"
+   ],
+   "redesSociales": [],
+   "denuncias": [],
+   "activo": true,
+   "fotoSubida": "2026-12-26T17:14:56.370Z",
+   "createdAt": "2026-12-26T17:14:56.375Z",
+   "updatedAt": "2026-12-26T17:14:56.439Z"
+  }
+ ],
+ "habilidades": [
+  {
+   "_id": "6b2ff61054e6b3238cee16bb",
+   "titulo": "Programación en JavaScript",
+   "codigo": "programacion_en_java_script",
+   "descripcion": "Capacidad para desarrollar aplicaciones web y lógica de negocio utilizando JS moderno.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16bc",
+   "titulo": "Desarrollo con Node.js y Express",
+   "codigo": "desarrollo_con_node_js_y_express",
+   "descripcion": "Creación de APIs RESTful, ruteo y manejo de middleware.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16bd",
+   "titulo": "Control de versiones con Git",
+   "codigo": "control_de_versiones_con_git",
+   "descripcion": "Manejo de repositorios, ramas y flujo de trabajo colaborativo.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16be",
+   "titulo": "Diseño y Documentación de APIs con OpenAPI",
+   "codigo": "disenio_y_documentacion_de_ap_is_con_open_api",
+   "descripcion": "Definición de contratos de servicio RESTful, esquemas de datos y especificaciones OpenAPI/Swagger.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16bf",
+   "titulo": "Pruebas de Integración con Postman",
+   "codigo": "pruebas_de_integracion_con_postman",
+   "descripcion": "Diseño y ejecución de colecciones de pruebas automatizadas para la verificación de endpoints HTTP.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c0",
+   "titulo": "Desarrollo Web React",
+   "codigo": "desarrollo_web_react",
+   "descripcion": "Construcción de interfaces web con componentes de React.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c1",
+   "titulo": "Testing E2E con Cypress",
+   "codigo": "testing_e_2_e_con_cypress",
+   "descripcion": "Automatización de pruebas de punta a punta sobre aplicaciones web.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c2",
+   "titulo": "Uso de Soap UI",
+   "codigo": "uso_de_soap_ui",
+   "descripcion": "Pruebas funcionales de servicios SOAP y REST.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c3",
+   "titulo": "Conocimientos de Pandas",
+   "codigo": "conocimientos_de_pandas",
+   "descripcion": "Limpieza, transformación y análisis de datos con Python y Pandas.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c4",
+   "titulo": "Diseño de interfaces con Figma",
+   "codigo": "diseno_de_interfaces_con_figma",
+   "descripcion": "Prototipos navegables y sistemas de diseño en Figma.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c5",
+   "titulo": "Bases de datos con MongoDB",
+   "codigo": "bases_de_datos_con_mongo_db",
+   "descripcion": "Modelado de documentos, índices y consultas de agregación.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c6",
+   "titulo": "Bases de datos relacionales con SQL",
+   "codigo": "bases_de_datos_relacionales_con_sql",
+   "descripcion": "Diseño de tablas, normalización y consultas SQL.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c7",
+   "titulo": "Desarrollo mobile con React Native",
+   "codigo": "desarrollo_mobile_con_react_native",
+   "descripcion": "Apps para Android e iOS con un mismo código en React.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c8",
+   "titulo": "Programación en Python",
+   "codigo": "programacion_en_python",
+   "descripcion": "Scripts, automatizaciones y servicios web con Python.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16c9",
+   "titulo": "Accesibilidad web",
+   "codigo": "accesibilidad_web",
+   "descripcion": "Sitios que se pueden usar con lector de pantalla y teclado (WCAG).",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16ca",
+   "titulo": "Despliegue con Docker",
+   "codigo": "despliegue_con_docker",
+   "descripcion": "Empaquetado de aplicaciones en contenedores y docker compose.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16cb",
+   "titulo": "Integración continua y despliegue",
+   "codigo": "integracion_continua_y_despliegue",
+   "descripcion": "Pipelines que prueban y publican el código en cada cambio.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16cc",
+   "titulo": "Investigación de experiencia de usuario",
+   "codigo": "investigacion_de_experiencia_de_usuario",
+   "descripcion": "Entrevistas, pruebas de usabilidad y mapas de recorrido.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee16cd",
+   "titulo": "Visualización de datos",
+   "codigo": "visualizacion_de_datos",
+   "descripcion": "Gráficos y tableros que se entienden de un vistazo.",
+   "createdAt": "2026-12-26T17:14:56.277Z",
+   "updatedAt": "2026-12-26T17:14:56.277Z"
+  }
+ ],
+ "colaboraciones": [
+  {
+   "_id": "6b2ff61054e6b3238cee1728",
+   "personaColaboradora": "a00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "perfil": "6b2ff61054e6b3238cee16e2",
+   "anonima": false,
+   "activo": true,
+   "createdAt": "2026-12-26T17:14:56.444Z",
+   "updatedAt": "2026-12-26T17:14:56.444Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee172c",
+   "personaColaboradora": "a00000000000000000000002",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "perfil": "6b2ff61054e6b3238cee16e3",
+   "anonima": false,
+   "activo": true,
+   "createdAt": "2026-12-26T17:14:56.445Z",
+   "updatedAt": "2026-12-26T17:14:56.445Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee172e",
+   "personaColaboradora": "a00000000000000000000003",
+   "proyecto": "6b2ff61054e6b3238cee16e6",
+   "perfil": "6b2ff61054e6b3238cee16e7",
+   "anonima": true,
+   "activo": true,
+   "createdAt": "2026-12-26T17:14:56.446Z",
+   "updatedAt": "2026-12-26T17:14:56.446Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1731",
+   "personaColaboradora": "a00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16ec",
+   "perfil": "6b2ff61054e6b3238cee16ed",
+   "anonima": false,
+   "activo": true,
+   "createdAt": "2026-12-26T17:14:56.447Z",
+   "updatedAt": "2026-12-26T17:14:56.447Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1733",
+   "personaColaboradora": "a00000000000000000000005",
+   "proyecto": "6b2ff61054e6b3238cee16f1",
+   "perfil": "6b2ff61054e6b3238cee16f2",
+   "anonima": false,
+   "activo": false,
+   "fechaBaja": "2026-12-11T17:14:56.447Z",
+   "bajaPor": "persona",
+   "createdAt": "2026-12-26T17:14:56.447Z",
+   "updatedAt": "2026-12-26T17:14:56.447Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1735",
+   "personaColaboradora": "a00000000000000000000006",
+   "proyecto": "6b2ff61054e6b3238cee16f1",
+   "perfil": "6b2ff61054e6b3238cee16f3",
+   "anonima": false,
+   "activo": false,
+   "fechaBaja": "2026-12-23T17:14:56.448Z",
+   "bajaPor": "colectivo",
+   "createdAt": "2026-12-26T17:14:56.448Z",
+   "updatedAt": "2026-12-26T17:14:56.448Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1738",
+   "personaColaboradora": "a00000000000000000000008",
+   "proyecto": "6b2ff61054e6b3238cee16f7",
+   "perfil": "6b2ff61054e6b3238cee16f8",
+   "anonima": false,
+   "activo": true,
+   "createdAt": "2026-12-26T17:14:56.449Z",
+   "updatedAt": "2026-12-26T17:14:56.449Z"
+  }
+ ],
+ "mensajes": [
+  {
+   "_id": "6b2ff61054e6b3238cee1744",
+   "colectivo": "c00000000000000000000001",
+   "personaColaboradora": "a00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "emisor": "colectivo",
+   "texto": "¡Hola! Vimos tu perfil y encaja con nuestro proyecto de donaciones.",
+   "leido": true,
+   "date": "2026-12-14T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1745",
+   "colectivo": "c00000000000000000000001",
+   "personaColaboradora": "a00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "emisor": "persona",
+   "texto": "¡Hola! Me interesa, ya me postulé al perfil de frontend.",
+   "leido": true,
+   "date": "2026-12-15T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1746",
+   "colectivo": "c00000000000000000000002",
+   "personaColaboradora": "a00000000000000000000004",
+   "proyecto": "6b2ff61054e6b3238cee16e6",
+   "emisor": "colectivo",
+   "texto": "Estamos buscando a alguien para analizar los datos de cosecha. ¿Te interesa?",
+   "leido": false,
+   "date": "2026-12-25T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1747",
+   "colectivo": "c00000000000000000000002",
+   "personaColaboradora": "a00000000000000000000007",
+   "proyecto": "6b2ff61054e6b3238cee16e6",
+   "emisor": "colectivo",
+   "texto": "Tenés experiencia con Cypress, ¿te sumás como tester del mapa?",
+   "leido": false,
+   "date": "2026-12-24T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1748",
+   "colectivo": "c00000000000000000000004",
+   "personaColaboradora": "a00000000000000000000006",
+   "proyecto": "6b2ff61054e6b3238cee16f1",
+   "emisor": "colectivo",
+   "texto": "Gracias por la documentación. Por ahora cerramos el perfil.",
+   "leido": true,
+   "date": "2026-12-23T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1749",
+   "colectivo": "c00000000000000000000004",
+   "personaColaboradora": "a00000000000000000000006",
+   "proyecto": "6b2ff61054e6b3238cee16f1",
+   "emisor": "persona",
+   "texto": "¿Podrían explicarme por qué me dieron de baja?",
+   "leido": false,
+   "date": "2026-12-24T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee174a",
+   "colectivo": "c00000000000000000000001",
+   "personaColaboradora": "a00000000000000000000005",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "emisor": "persona",
+   "texto": "¡Hola! Me postulé al perfil de frontend. Tengo experiencia con React y puedo sumar unas 10 horas por semana.",
+   "leido": true,
+   "date": "2026-12-22T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee174b",
+   "colectivo": "c00000000000000000000001",
+   "personaColaboradora": "a00000000000000000000005",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "emisor": "colectivo",
+   "texto": "¡Gracias, Fer! Estamos revisando las postulaciones esta semana. ¿Nos pasás algún proyecto tuyo en React para ver?",
+   "leido": true,
+   "date": "2026-12-23T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee174c",
+   "colectivo": "c00000000000000000000001",
+   "personaColaboradora": "a00000000000000000000005",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "emisor": "persona",
+   "texto": "Claro, en mi GitHub está el repo de una app de turnos que hice con React y Express.",
+   "leido": true,
+   "date": "2026-12-23T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee174d",
+   "colectivo": "c00000000000000000000001",
+   "personaColaboradora": "a00000000000000000000005",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "emisor": "colectivo",
+   "texto": "Lo vimos y nos gustó mucho. ¿Podés el jueves a las 19 para una charla corta por videollamada?",
+   "leido": false,
+   "date": "2026-12-25T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee174e",
+   "colectivo": "c00000000000000000000002",
+   "personaColaboradora": "a00000000000000000000005",
+   "proyecto": "6b2ff61054e6b3238cee16ea",
+   "emisor": "colectivo",
+   "texto": "¡Hola! Estamos armando el catálogo de la feria de semillas y buscamos alguien con React. ¿Te interesa sumarte?",
+   "leido": false,
+   "date": "2026-12-26T17:14:56.452Z",
+   "createdAt": "2026-12-26T17:14:56.452Z",
+   "updatedAt": "2026-12-26T17:14:56.452Z"
+  }
+ ],
+ "notificaciones": [
+  {
+   "_id": "6b2ff61054e6b3238cee174f",
+   "personaColaboradora": "a00000000000000000000005",
+   "colectivo": "c00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "destinatario": "persona",
+   "texto": "Hola FullstackFer!, se publicó el proyecto \"Plataforma de Donaciones Comunitarias\" del colectivo Colectivo Ambiental CABA que busca perfiles acordes a tus habilidades",
+   "createdAt": "2026-12-26T10:14:56.454Z",
+   "updatedAt": "2026-12-26T17:14:56.454Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1750",
+   "personaColaboradora": "a00000000000000000000005",
+   "colectivo": "c00000000000000000000002",
+   "proyecto": "6b2ff61054e6b3238cee16e6",
+   "destinatario": "persona",
+   "texto": "Hola FullstackFer!, se publicó el proyecto \"Mapa de Huertas Urbanas\" del colectivo Red de Huertas de Palermo que busca perfiles acordes a tus habilidades",
+   "createdAt": "2026-12-26T03:14:56.454Z",
+   "updatedAt": "2026-12-26T17:14:56.454Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1751",
+   "personaColaboradora": "a00000000000000000000005",
+   "colectivo": "c00000000000000000000002",
+   "proyecto": "6b2ff61054e6b3238cee16ea",
+   "destinatario": "persona",
+   "texto": "Hola FullstackFer!, se publicó el proyecto \"Feria de Semillas Online\" del colectivo Red de Huertas de Palermo que busca perfiles acordes a tus habilidades",
+   "createdAt": "2026-12-25T20:14:56.454Z",
+   "updatedAt": "2026-12-26T17:14:56.454Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1752",
+   "personaColaboradora": "a00000000000000000000004",
+   "colectivo": "c00000000000000000000002",
+   "proyecto": "6b2ff61054e6b3238cee16e6",
+   "destinatario": "persona",
+   "texto": "Hola DataSol!, se publicó el proyecto \"Mapa de Huertas Urbanas\" del colectivo Red de Huertas de Palermo que busca perfiles acordes a tus habilidades",
+   "createdAt": "2026-12-25T13:14:56.454Z",
+   "updatedAt": "2026-12-26T17:14:56.454Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1753",
+   "personaColaboradora": "a00000000000000000000005",
+   "colectivo": "c00000000000000000000001",
+   "proyecto": "6b2ff61054e6b3238cee16e1",
+   "destinatario": "colectivo",
+   "texto": "Hola Colectivo Ambiental CABA!, hay una nueva persona colaboradora \"FullstackFer\" la cual tiene habilidades acordes al proyecto \"Plataforma de Donaciones Comunitarias\"",
+   "createdAt": "2026-12-25T06:14:56.454Z",
+   "updatedAt": "2026-12-26T17:14:56.454Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1754",
+   "personaColaboradora": "a00000000000000000000007",
+   "colectivo": "c00000000000000000000002",
+   "proyecto": "6b2ff61054e6b3238cee16e6",
+   "destinatario": "persona",
+   "texto": "Hola PixelPampa!, se publicó el proyecto \"Mapa de Huertas Urbanas\" del colectivo Red de Huertas de Palermo que busca perfiles acordes a tus habilidades",
+   "createdAt": "2026-12-24T23:14:56.454Z",
+   "updatedAt": "2026-12-26T17:14:56.454Z"
+  },
+  {
+   "_id": "6b2ff61054e6b3238cee1755",
+   "personaColaboradora": "a00000000000000000000007",
+   "colectivo": "c00000000000000000000002",
+   "proyecto": "6b2ff61054e6b3238cee16e6",
+   "destinatario": "colectivo",
+   "texto": "Hola Red de Huertas de Palermo!, hay una nueva persona colaboradora \"PixelPampa\" la cual tiene habilidades acordes al proyecto \"Mapa de Huertas Urbanas\"",
+   "createdAt": "2026-12-24T16:14:56.454Z",
+   "updatedAt": "2026-12-26T17:14:56.454Z"
+  }
+ ]
+}

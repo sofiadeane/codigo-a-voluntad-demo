@@ -1,0 +1,8 @@
+{
+  "name": "codigo-a-voluntad-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  }
+}

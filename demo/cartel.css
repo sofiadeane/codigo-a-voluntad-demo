@@ -1,0 +1,120 @@
+/* El cartel y el cuadro de ingreso de la demo. Usan las tipografías del sitio. */
+.demo-cartel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding: 0.25rem clamp(1rem, 4vw, 2rem);
+  background: #1d1d1b;
+  color: #fff;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.demo-cartel p {
+  margin: 0;
+  color: inherit;
+}
+
+.demo-cartel div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.25rem;
+}
+
+.demo-cartel button {
+  min-height: 2.75rem;
+  padding: 0 0.6rem;
+  border: 0;
+  background: none;
+  color: #fff;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.demo-cartel button[aria-pressed="true"] {
+  font-weight: 700;
+  text-decoration-thickness: 0.2em;
+}
+
+.demo-cartel button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: -3px;
+}
+
+/* En el celular, solo lo imprescindible: el grupo de botones ya tiene su nombre para el lector. */
+@media (max-width: 48em) {
+  .demo-cartel {
+    gap: 0;
+    padding-top: 0.5rem;
+  }
+
+  .demo-cartel span {
+    display: none;
+  }
+
+  .demo-cartel button {
+    padding: 0 0.9rem 0 0;
+  }
+}
+
+.demo-ingreso {
+  width: min(28rem, calc(100vw - 2rem));
+  margin: auto;
+  padding: 1.5rem;
+  border: 3px solid #1d1d1b;
+  background: #fff;
+  color: #1d1d1b;
+}
+
+.demo-ingreso::backdrop {
+  background: rgb(0 0 0 / 60%);
+}
+
+.demo-ingreso h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+.demo-ingreso ul {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.demo-ingreso button {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.6rem 1rem;
+  border: 2px solid #1d1d1b;
+  background: #fff;
+  color: #1d1d1b;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.demo-ingreso button strong {
+  display: block;
+}
+
+.demo-ingreso button:hover {
+  background: #eee;
+}
+
+.demo-ingreso button:focus-visible {
+  outline: 3px solid #1d1d1b;
+  outline-offset: 3px;
+}
+
+@media print {
+  .demo-cartel {
+    display: none;
+  }
+}

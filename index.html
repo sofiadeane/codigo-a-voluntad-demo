@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Demo navegable de Código a Voluntad, con datos inventados." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Código a Voluntad (demo)</title>
+    <script>
+      // Igual que en el sitio: aplica las opciones de accesibilidad guardadas antes de dibujar.
+      try {
+        var guardadas = JSON.parse(localStorage.getItem("cav-accesibilidad") || "[]");
+        if (Array.isArray(guardadas)) document.documentElement.dataset.accesibilidad = guardadas.join(" ");
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <aside id="demo-cartel" class="demo-cartel" aria-label="Sobre esta demo">
+      <p><strong>Demo con datos inventados.</strong> <span>Lo que cambies queda solo en esta pestaña.</span></p>
+      <div role="group" aria-label="Ver la demo como">
+        <span>Ver como</span>
+        <button type="button" value="visitante">Visitante</button>
+        <button type="button" value="col">Colaboradora</button>
+        <button type="button" value="org">Organización</button>
+        <button type="button" value="adm">Administración</button>
+        <button type="button" value="reiniciar">Reiniciar</button>
+      </div>
+    </aside>
+    <div id="root"></div>
+    <dialog id="demo-ingreso" class="demo-ingreso" aria-labelledby="demo-ingreso-titulo">
+      <form method="dialog">
+        <h2 id="demo-ingreso-titulo">¿Con qué cuenta querés entrar?</h2>
+        <p>En el sitio real acá se ingresa con usuario y clave. En la demo alcanza con elegir.</p>
+        <ul></ul>
+        <button value="">Volver al inicio</button>
+      </form>
+    </dialog>
+    <script type="module" src="/demo/main.js"></script>
+  </body>
+</html>
