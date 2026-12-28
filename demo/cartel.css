@@ -1,4 +1,4 @@
-/* El cartel y el cuadro de ingreso de la demo. Usan las tipografías del sitio. */
+/* El cartel y la pantalla de ingreso de la demo. Usan las tipografías del sitio. */
 .demo-cartel {
   display: flex;
   flex-wrap: wrap;
@@ -22,6 +22,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 0 0.25rem;
+  margin-inline-start: auto;
 }
 
 .demo-cartel button {
@@ -53,8 +54,17 @@
     padding-top: 0.5rem;
   }
 
-  .demo-cartel span {
+  .demo-cartel div {
+    margin-inline-start: 0;
+  }
+
+  .demo-cartel p:first-child span,
+  body:not(:has(.demo-ingresar)) .demo-cartel div span {
     display: none;
+  }
+
+  .demo-cartel div span {
+    padding-inline-end: 0.9rem;
   }
 
   .demo-cartel button {
@@ -62,55 +72,46 @@
   }
 }
 
-.demo-ingreso {
-  width: min(28rem, calc(100vw - 2rem));
-  margin: auto;
-  padding: 1.5rem;
-  border: 3px solid #1d1d1b;
-  background: #fff;
-  color: #1d1d1b;
+/* La pantalla de ingreso (Ingresar.js). Mientras se ve, el cartel resalta "Ver como" y muestra la
+   pista: es la única forma de entrar. */
+.demo-ingresar {
+  max-width: 34rem;
 }
 
-.demo-ingreso::backdrop {
-  background: rgb(0 0 0 / 60%);
-}
-
-.demo-ingreso h2 {
-  margin: 0 0 0.5rem;
-  font-size: 1.5rem;
-}
-
-.demo-ingreso ul {
+.demo-ingresar form {
   display: grid;
-  gap: 0.5rem;
-  margin: 1rem 0;
-  padding: 0;
-  list-style: none;
+  gap: var(--space-5);
+  justify-items: start;
 }
 
-.demo-ingreso button {
+.demo-ingresar form > div {
   width: 100%;
-  min-height: 2.75rem;
-  padding: 0.6rem 1rem;
-  border: 2px solid #1d1d1b;
-  background: #fff;
-  color: #1d1d1b;
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
 }
 
-.demo-ingreso button strong {
+.demo-ingresar input:disabled {
+  background: var(--color-hover);
+  border-style: dashed;
+  cursor: not-allowed;
+}
+
+.demo-cartel .demo-pista {
+  display: none;
+  flex-basis: 100%;
+  padding-block: 0.5rem;
+  color: #ffd45c;
+  font-weight: 700;
+  text-align: end;
+}
+
+body:has(.demo-ingresar) .demo-pista {
   display: block;
 }
 
-.demo-ingreso button:hover {
-  background: #eee;
-}
-
-.demo-ingreso button:focus-visible {
-  outline: 3px solid #1d1d1b;
-  outline-offset: 3px;
+body:has(.demo-ingresar) .demo-cartel [role="group"] {
+  margin-top: 0.5rem;
+  padding: 0 0.6rem;
+  outline: 2px solid #ffd45c;
+  border-radius: 0.5rem;
 }
 
 @media print {

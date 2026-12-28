@@ -1,10 +1,21 @@
-// El cartel de arriba (con quién se está mirando) y el cuadro para elegir cuenta.
+// El cartel de arriba: muestra con qué cuenta se está mirando y permite cambiarla.
 import { CUENTAS, cuentaActual, guardarCuenta, ir, olvidarCuenta } from "./cuentas.js";
 import { reiniciarDatos } from "./backend.js";
 
-const INICIO = { col: "/panel", org: "/org", adm: "/admin", nueva: "/registro" };
 const cartel = document.getElementById("demo-cartel");
 const actual = cuentaActual()?.tipo ?? "visitante";
+
+/**
+ * A dónde va una cuenta al elegirla: a la pantalla que había mandado a ingresar (?volver=), si es
+ * pública o de esa cuenta; si no, a su inicio.
+ */
+function destino(tipo) {
+  const { inicio } = CUENTAS[tipo];
+  const volver = new URLSearchParams(location.search).get("volver");
+  if (tipo === "nueva" || !volver?.startsWith("/") || volver.startsWith("//")) return inicio;
+  const area = Object.values(CUENTAS).find((c) => `${volver}/`.startsWith(`${c.inicio}/`));
+  return !area || area.inicio === inicio ? volver : inicio;
+}
 
 cartel.querySelector(`[value=${actual}]`)?.setAttribute("aria-pressed", "true");
 cartel.addEventListener("click", ({ target }) => {
@@ -17,16 +28,6 @@ cartel.addEventListener("click", ({ target }) => {
     ir("/");
   } else if (target.value) {
     guardarCuenta(target.value, CUENTAS[target.value].id);
-    ir(INICIO[target.value]);
+    ir(destino(target.value));
   }
 });
-
-const opciones = document.querySelector("#demo-ingreso ul");
-for (const [tipo, { texto, detalle }] of Object.entries(CUENTAS)) {
-  const boton = document.createElement("button");
-  boton.value = tipo;
-  boton.append(Object.assign(document.createElement("strong"), { textContent: texto }), detalle);
-  const item = document.createElement("li");
-  item.append(boton);
-  opciones.append(item);
-}

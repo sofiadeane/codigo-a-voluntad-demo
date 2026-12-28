@@ -1,5 +1,5 @@
-// Arma la demo con el código del equipo (carpeta equipo/, sin modificar) y cambia solo dos piezas:
-// el servicio de ingreso (Keycloak) y el captcha. El servidor se reemplaza en demo/conexion.js.
+// Arma la demo con el código del equipo (carpeta equipo/, sin modificar) y cambia solo tres piezas:
+// el servicio de ingreso (Keycloak), la pantalla que lleva a él y el captcha. El servidor se reemplaza en demo/conexion.js.
 import { copyFileSync, cpSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
@@ -13,10 +13,11 @@ export default defineConfig({
   publicDir: "equipo/packages/frontend/public",
   define: { "import.meta.env.VITE_API_URL": JSON.stringify("https://api.example.org") },
   resolve: {
-    alias: {
-      "keycloak-js": ruta("demo/keycloak.js"),
-      "@hcaptcha/react-hcaptcha": ruta("demo/captcha.js"),
-    },
+    alias: [
+      { find: "keycloak-js", replacement: ruta("demo/keycloak.js") },
+      { find: "@hcaptcha/react-hcaptcha", replacement: ruta("demo/captcha.js") },
+      { find: /^.*\/paginas\/acceso\/Ingresar\.js$/, replacement: ruta("demo/Ingresar.js") },
+    ],
   },
   plugins: [
     react({ include: /\.(js|jsx)$/ }),

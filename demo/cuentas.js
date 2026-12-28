@@ -1,9 +1,10 @@
-// Las cuentas con las que se puede entrar a la demo. La elegida queda en esta pestaña del navegador.
+// Las cuentas con las que se puede mirar la demo, y en qué pantalla arranca cada una.
+// La elegida queda en esta pestaña del navegador.
 export const CUENTAS = {
-  col: { texto: "Colaboradora", detalle: "FullstackFer", id: "a00000000000000000000005" },
-  org: { texto: "Organización", detalle: "Colectivo Ambiental CABA", id: "c00000000000000000000001" },
-  adm: { texto: "Administración", detalle: "Revisa denuncias y reportes", id: "admin" },
-  nueva: { texto: "Cuenta nueva", detalle: "Para recorrer el registro", id: null },
+  col: { id: "a00000000000000000000005", inicio: "/panel" }, // FullstackFer
+  org: { id: "c00000000000000000000001", inicio: "/org" }, // Colectivo Ambiental CABA
+  adm: { id: "admin", inicio: "/admin" },
+  nueva: { id: null, inicio: "/registro" }, // ya ingresó, pero le falta completar el registro
 };
 
 const CLAVE = "cav-demo-cuenta";

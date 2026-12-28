@@ -55,6 +55,10 @@ function exigir(condicion, status, error, ...datosDelMensaje) {
   if (!condicion) throw new ErrorDeApi(status, error, ...datosDelMensaje);
 }
 
+/** Registrarse también pide haber ingresado: el perfil se completa con la sesión ya abierta. */
+const exigirSesion = () =>
+  exigir(cuentaActual(), 401, "Para registrarte, elegí «Cuenta nueva» en el menú «Ver como», arriba de todo.");
+
 const E = ErrorCatalog;
 const buscarProyecto = (id) => porId(db.proyectos, id) ?? exigir(false, 404, E.PROYECTO_NO_ENCONTRADO, id);
 const buscarColectivo = (id) => porId(db.colectivos, id) ?? exigir(false, 404, E.COLECTIVO_NO_ENCONTRADO, id);
@@ -377,6 +381,7 @@ const RUTAS = {
   "GET /colectivos": (_p, q) => paginar(db.colectivos.filter((c) => c.activo).map(sinPrivados), q),
   "GET /colectivos/:id": ({ id }) => sinPrivados(buscarColectivo(id)),
   "POST /colectivos": (_p, _q, { captcha, ...cuerpo }) => {
+    exigirSesion();
     exigir(!db.colectivos.some((c) => c.nombre === cuerpo.nombre), 409, E.COLECTIVO_YA_EXISTE, cuerpo.nombre);
     const colectivo = nuevo({ redesSociales: [], ...cuerpo, proyectos: [], denuncias: [], activo: true });
     db.colectivos.push(colectivo);
@@ -423,6 +428,7 @@ const RUTAS = {
     return buscarPersona(id).contactos;
   },
   "POST /colaboradoras": (_p, _q, { captcha, ...cuerpo }) => {
+    exigirSesion();
     const persona = nuevo({
       contactos: [],
       redesSociales: [],
