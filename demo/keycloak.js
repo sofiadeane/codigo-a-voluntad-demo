@@ -1,6 +1,6 @@
-// Ocupa el lugar de "keycloak-js", el servicio de ingreso. En la demo no hay clave:
-// se elige una cuenta de ejemplo en el cuadro "¿Con qué cuenta querés entrar?".
-import { CUENTAS, cuentaActual, guardarCuenta, ir, olvidarCuenta } from "./cuentas.js";
+// Ocupa el lugar de "keycloak-js", el servicio de ingreso. En la demo no hay clave: la sesión es la
+// cuenta elegida en "Ver como" (cartel.js). El formulario de ingreso es Ingresar.js.
+import { cuentaActual, ir, olvidarCuenta } from "./cuentas.js";
 
 export default class Keycloak {
   async init() {
@@ -13,19 +13,6 @@ export default class Keycloak {
 
   async updateToken() {
     return false;
-  }
-
-  login({ redirectUri }) {
-    const { pathname, search } = new URL(redirectUri);
-    const cuadro = document.getElementById("demo-ingreso");
-    if (cuadro.open) return;
-    cuadro.onclose = () => {
-      if (!cuadro.returnValue) return ir("/"); // cerró sin elegir
-      guardarCuenta(cuadro.returnValue, CUENTAS[cuadro.returnValue].id);
-      ir(pathname + search);
-    };
-    cuadro.returnValue = "";
-    cuadro.showModal();
   }
 
   logout() {

@@ -12,12 +12,15 @@ ingreso. La demo usa el front del equipo, sin modificarlo, y reemplaza lo que fa
 | En el proyecto | En la demo |
 | --- | --- |
 | Servidor y base de datos | `demo/backend.js`: contesta los mismos pedidos, con las mismas reglas |
-| Ingreso con Keycloak | `demo/keycloak.js`: se elige una cuenta de ejemplo, sin clave |
+| Ingreso con Keycloak | `demo/keycloak.js` y `demo/Ingresar.js`: la cuenta se elige en "Ver como", arriba de todo |
 | Captcha | `demo/captcha.js`: se saltea |
 | Fotos guardadas en la base | `demo/fotos/`: un archivo por foto |
 
 `demo/conexion.js` desvía los pedidos del front hacia `demo/backend.js`. `demo/cartel.js` es el cartel
 de arriba, que permite cambiar de cuenta. `vite.config.js` junta todo.
+
+Los permisos son los del sitio: quien mira como visitante y abre una pantalla interna va al ingreso.
+"Cuenta nueva" entra sin perfil, para recorrer el registro.
 
 Lo que se cambia queda en la pestaña del navegador: se borra al cerrarla o con "Reiniciar".
 
